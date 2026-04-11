@@ -62,10 +62,10 @@ jobs:
 
       - name: Restore renv
         run: |
-          Rscript -e 'install.packages("renv"); renv::restore(project = ".", lockfile = "renv.lock", prompt = FALSE)'
+          Rscript -e 'options(repos = c(CRAN = Sys.getenv("RSPM", unset = "https://cloud.r-project.org"))); install.packages("renv"); renv::restore(project = ".", lockfile = "renv.lock", prompt = FALSE)'
 
       - name: Run tests
-        run: Rscript tests/run_tests.R
+        run: Rscript -e 'source("renv/activate.R"); source("tests/run_tests.R")'
 
       - name: Upload test results
         if: always()
