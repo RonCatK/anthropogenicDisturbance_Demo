@@ -69,7 +69,7 @@ jobs:
       - name: Restore renv
         run: |
           unset RENV_CONFIG_REPOS_OVERRIDE
-          Rscript -e 'options(repos = c(CRAN = Sys.getenv("RSPM", unset = "https://cloud.r-project.org"))); install.packages("renv"); renv::restore(project = ".", lockfile = "renv.lock", prompt = FALSE)'
+          Rscript -e 'options(repos = c(CRAN = Sys.getenv("RSPM", unset = "https://cloud.r-project.org"))); source("renv/activate.R"); renv::restore(project = ".", lockfile = "renv.lock", prompt = FALSE)'
 
       - name: Run tests
         run: Rscript -e 'source("renv/activate.R"); source("tests/run_tests.R")'
