@@ -38,6 +38,7 @@ jobs:
             libfontconfig1-dev \
             libharfbuzz-dev \
             libfribidi-dev \
+            libmagick++-dev \
             cmake \
             libabsl-dev \
             libcairo2-dev \
