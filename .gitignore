@@ -31,6 +31,7 @@ vignettes/*.pdf
 docs/
 !docs/
 docs/*
+!docs/TESTING.md
 !docs/traceability/
 !docs/traceability/**
 # translation temp files
