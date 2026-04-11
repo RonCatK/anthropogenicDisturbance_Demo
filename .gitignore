@@ -39,3 +39,6 @@ outputs/
 inputs/
 temp/
 
+.reference/
+renv/library/
+renv/staging/

@@ -1,4 +1,3 @@
-
 #### setLibPaths start #### New File:TRUE # DO NOT EDIT BETWEEN THESE LINES
 ### DELETE THESE LINES BELOW TO RESTORE STANDARD R Package LIBRARY
 ### Previous .libPaths: /home/tmichele/R/x86_64-pc-linux-gnu-library/4.4, /opt/R/4.4.1/lib/R/library
@@ -26,3 +25,4 @@
 }
 message("To reset libPaths to previous state, run: Require::setupOff() (or delete section in .Rprofile file)") 
 #### setLibPaths end
+source("renv/activate.R")
