@@ -29,6 +29,10 @@ vignettes/*.pdf
 .Renviron
 # pkgdown site
 docs/
+!docs/
+docs/*
+!docs/traceability/
+!docs/traceability/**
 # translation temp files
 po/*~
 # RStudio Connect folder

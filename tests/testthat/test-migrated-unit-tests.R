@@ -1,3 +1,4 @@
+# @requirement REQ-010: Study-area helpers support fixed fixtures and invalid-location errors
 test_that("studyAreaGenerator supports fixed Demo study area fixtures", {
   source(file.path(demo_project_root(), "R", "studyAreaMakers.R"))
 
@@ -11,6 +12,7 @@ test_that("studyAreaGenerator supports fixed Demo study area fixtures", {
   expect_error(studyAreaGenerator(where = "Somewhere", plotting = FALSE))
 })
 
+# @requirement REQ-011: Optional rasterToMatch integration returns a CRS-aligned raster
 test_that("rtmGenerator opt-in integration path returns a SpatRaster", {
   skip_if_not(
     identical(Sys.getenv("DEMO_RUN_NETWORK_TESTS"), "true"),

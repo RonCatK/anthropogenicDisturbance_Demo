@@ -1,3 +1,4 @@
+# @requirement REQ-006: Minimal Demo spatial fixtures use compatible geometry
 test_that("minimal input raster and study area share CRS and extent constraints", {
   objects <- demo_fixture_objects()
   rtm <- objects$rasterToMatch
@@ -17,6 +18,7 @@ test_that("minimal input raster and study area share CRS and extent constraints"
   expect_lte(area_ext$ymax, raster_ext$ymax)
 })
 
+# @requirement REQ-007: DataPrep init preserves geometry contracts
 test_that("DataPrep init preserves fixture layer geometry contracts", {
   sim <- demo_sim_init(modules = "anthroDisturbance_DataPrep")
   event_fun <- get(

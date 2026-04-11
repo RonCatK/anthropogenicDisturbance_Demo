@@ -1,3 +1,4 @@
+# @requirement REQ-003: A minimal stubbed Demo run completes the upstream module event chain
 test_that("minimal stubbed end-to-end SpaDES run completes", {
   sim <- demo_run_stubbed_spades(seed = 123)
   completed <- SpaDES.core::completed(sim)
@@ -14,6 +15,7 @@ test_that("minimal stubbed end-to-end SpaDES run completes", {
                     completed$eventType == "generatingDisturbances"))
 })
 
+# @requirement REQ-004: runMe declares upstream module sources and key module parameters
 test_that("real Demo runMe entry point still declares upstream module params", {
   runme <- readLines(file.path(demo_project_root(), "runMe.R"), warn = FALSE)
 

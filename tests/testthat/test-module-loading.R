@@ -1,3 +1,4 @@
+# @requirement REQ-001: Demo tracks the four upstream modules required by the simulation
 test_that("all Demo modules are present as upstream submodules", {
   paths <- demo_module_paths()
 
@@ -11,6 +12,7 @@ test_that("all Demo modules are present as upstream submodules", {
   }
 })
 
+# @requirement REQ-002: All Demo modules initialize through SpaDES
 test_that("all four modules load through SpaDES simInit", {
   sim <- demo_sim_init()
 

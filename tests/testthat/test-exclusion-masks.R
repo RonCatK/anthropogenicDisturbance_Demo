@@ -1,3 +1,4 @@
+# @requirement REQ-008: Generated disturbance candidates do not occupy excluded cells
 test_that("fixture disturbance candidates exclude masked cells", {
   rtm <- demo_fixture_raster(0, n = 6)
   allowed <- rtm
@@ -19,6 +20,7 @@ test_that("fixture disturbance candidates exclude masked cells", {
   expect_gt(sum(terra::values(generated), na.rm = TRUE), 0)
 })
 
+# @requirement REQ-009: Generator receives an aligned feature-avoidance layer
 test_that("Generator receives a featuresToAvoid layer aligned to rasterToMatch", {
   sim <- demo_sim_init(modules = "anthroDisturbance_Generator")
 

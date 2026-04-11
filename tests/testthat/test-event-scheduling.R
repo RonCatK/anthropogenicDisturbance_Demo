@@ -1,3 +1,4 @@
+# @requirement REQ-005: Module follow-up events are scheduled for the Demo start year
 test_that("module init events schedule the expected follow-up events", {
   sim <- demo_run_stubbed_spades(seed = 11)
   completed <- SpaDES.core::completed(sim)
