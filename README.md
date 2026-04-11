@@ -1,5 +1,7 @@
 # anthropogenicDisturbance_Demo
 
+[![Test Suite](https://github.com/tati-micheletti/anthropogenicDisturbance_Demo/actions/workflows/test-suite.yml/badge.svg)](https://github.com/tati-micheletti/anthropogenicDisturbance_Demo/actions/workflows/test-suite.yml)
+
 This is a repository to run all three modules of the anthropogenic disturbance 
 generation (with examples in the Northwest Territories).
 
@@ -13,4 +15,3 @@ another software which supports `.Rproj` files:
 
 If you encounter any problems, please open an Issue with a reproducible example, 
 and a detail description of your system so I can provide a bug fix. 
-
