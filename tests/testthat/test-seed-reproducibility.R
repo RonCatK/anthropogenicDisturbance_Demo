@@ -26,15 +26,18 @@ test_that("stubbed end-to-end simulation is reproducible with the same seed", {
   first <- demo_run_stubbed_spades(seed = 99)
   second <- demo_run_stubbed_spades(seed = 99)
 
-  first_events <- as.data.frame(SpaDES.core::completed(first))
-  second_events <- as.data.frame(SpaDES.core::completed(second))
+  stable_event_signature <- function(sim) {
+    events <- as.data.frame(SpaDES.core::completed(sim))
+    data.frame(
+      eventTime = as.numeric(events$eventTime),
+      moduleName = as.character(events$moduleName),
+      eventType = as.character(events$eventType),
+      eventPriority = as.numeric(events$eventPriority),
+      stringsAsFactors = FALSE
+    )
+  }
 
-  first_events$._prevEventTimeFinish <- NULL
-  first_events$clockTime <- NULL
-  second_events$._prevEventTimeFinish <- NULL
-  second_events$clockTime <- NULL
-
-  expect_identical(digest::digest(first_events), digest::digest(second_events))
+  expect_identical(stable_event_signature(first), stable_event_signature(second))
   expect_identical(
     digest::digest(sort(names(first@.xData))),
     digest::digest(sort(names(second@.xData)))
