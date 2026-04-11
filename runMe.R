@@ -46,9 +46,9 @@ for (i in 1:5){
                  outputPath = file.path("outputs", runName)),
     modules =c(
       "tati-micheletti/getReadySimulationFiles@main",
-      "tati-micheletti/anthroDisturbance_DataPrep@main",
-      "tati-micheletti/potentialResourcesNT_DataPrep@main",
-      "tati-micheletti/anthroDisturbance_Generator@main"
+      "RonCatK/anthroDisturbance_DataPrep@Testing",
+      "RonCatK/potentialResourcesNT_DataPrep@Testing",
+      "RonCatK/anthroDisturbance_Generator@Testing"
     ),
     options = list(spades.allowInitDuringSimInit = TRUE,
                    reproducible.cacheSaveFormat = "rds",
@@ -120,9 +120,9 @@ for (i in 1:5){
                  outputPath = file.path("outputs", runName)),
     modules =c(
       "tati-micheletti/getReadySimulationFiles@main",
-      "tati-micheletti/anthroDisturbance_DataPrep@main",
-      "tati-micheletti/potentialResourcesNT_DataPrep@main",
-      "tati-micheletti/anthroDisturbance_Generator@main"
+      "RonCatK/anthroDisturbance_DataPrep@Testing",
+      "RonCatK/potentialResourcesNT_DataPrep@Testing",
+      "RonCatK/anthroDisturbance_Generator@Testing"
     ),
     options = list(spades.allowInitDuringSimInit = TRUE,
                    reproducible.cacheSaveFormat = "rds",
