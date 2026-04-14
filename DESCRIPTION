@@ -1,0 +1,47 @@
+Type: Project
+Package: anthropogenicDisturbanceDemo
+Title: Anthropogenic Disturbance Demo
+Version: 0.0.0.9000
+Description: SpaDES simulation project for anthropogenic disturbance scenarios.
+Encoding: UTF-8
+Imports:
+    crayon,
+    data.table,
+    digest,
+    doParallel,
+    dplyr,
+    fasterize,
+    foreach,
+    ggplot2,
+    ggspatial,
+    googledrive,
+    gridExtra,
+    gtable,
+    interpretCI,
+    maptiles,
+    patchwork,
+    prettymapr,
+    qs,
+    R.utils,
+    raster,
+    RCurl,
+    reproducible,
+    Require,
+    rnaturalearth,
+    rnaturalearthdata,
+    roads,
+    scales,
+    sf,
+    SpaDES.core (>= 2.1.5.9003),
+    SpaDES.project,
+    SpaDES.tools,
+    spaths,
+    stringi,
+    stringr,
+    terra,
+    testthat,
+    tictoc,
+    tidyterra,
+    truncnorm,
+    units,
+    viridis
