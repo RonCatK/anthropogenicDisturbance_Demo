@@ -18,7 +18,7 @@ The default suite targets the upstream `tati-micheletti/*` submodules vendored u
 - `test-input-layer-integrity.R`: verifies CRS, extent, and resolution contracts for minimal Demo fixtures.
 - `test-exclusion-masks.R`: verifies masked cells are excluded in fixture disturbance candidates and the Generator receives an aligned exclusion layer.
 - `test-smoke-run.R`: runs a minimal end-to-end SpaDES event loop with external/download-heavy functions stubbed inside the test sim environment.
-- `test-migrated-unit-tests.R`: ports useful coverage from `unitTests/tests.R`; the network-backed `rtmGenerator()` check is opt-in.
+- `test-migrated-unit-tests.R`: covers the useful legacy study-area checks; the network-backed `rtmGenerator()` check is opt-in.
 
 ## Running
 
@@ -37,4 +37,4 @@ To run the Google Drive-backed RTM integration test:
 DEMO_RUN_NETWORK_TESTS=true Rscript tests/run_tests.R
 ```
 
-The existing `unitTests/` directory is preserved as-is for comparison while the new harness uses the standard `tests/testthat/` layout.
+Obsolete legacy tests have been removed; the supported harness uses the standard `tests/testthat/` layout.

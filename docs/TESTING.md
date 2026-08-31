@@ -31,7 +31,7 @@ DEMO_RUN_NETWORK_TESTS=true Rscript tests/run_tests.R
 - `test-exclusion-masks.R`: checks simple exclusion-mask behavior and verifies that `anthroDisturbance_Generator` receives a `featuresToAvoid` raster aligned to `rasterToMatch`.
 - `test-seed-reproducibility.R`: checks that fixed seeds give reproducible study-area fixtures and stubbed end-to-end simulation signatures.
 - `test-smoke-run.R`: runs a minimal stubbed SpaDES workflow across the four modules. Heavy or download-backed functions are replaced in the test environment so this remains a small CI-friendly smoke test.
-- `test-migrated-unit-tests.R`: ports useful checks from the older `unitTests/tests.R` file, including `studyAreaGenerator()` behavior. The `rtmGenerator()` test in this file is opt-in through `DEMO_RUN_NETWORK_TESTS=true`.
+- `test-migrated-unit-tests.R`: covers useful legacy `studyAreaGenerator()` behavior. The `rtmGenerator()` test in this file is opt-in through `DEMO_RUN_NETWORK_TESTS=true`.
 
 Shared fixture and SpaDES helpers live in `tests/helpers/setup.R`. Testthat helper files in `tests/testthat/` load those helpers and provide static parsing helpers for `runMe.R` and module metadata.
 
